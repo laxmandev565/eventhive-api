@@ -7,6 +7,7 @@ import { globalErrorHandler } from "./middleware/error.middleware.js";
 import eventRoutes from "./modules/event/event.route.js";
 import bookingRoutes from "./modules/booking/booking.route.js";
 
+
 const app = express();
 
 app.use(cors());
