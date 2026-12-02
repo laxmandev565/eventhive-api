@@ -10,6 +10,8 @@ const envSchema = z.object({
   JWT_EXPIRES_IN: z.string().default("7d"),
 });
 
+
+
 const parsedEnv = envSchema.safeParse(process.env);
 
 if (!parsedEnv.success) {
