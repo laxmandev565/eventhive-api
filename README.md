@@ -111,6 +111,9 @@ Base URL:
 http://localhost:5000/api/v1
 ```
 
+Live Deployment URL: https://eventhive-api-ashy.vercel.app/
+
+
 ### Authentication
 
 | Method | Endpoint | Description |
