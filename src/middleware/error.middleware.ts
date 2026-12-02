@@ -24,6 +24,7 @@ export const globalErrorHandler: ErrorRequestHandler = (
     statusCode < 500
       ? error.message
       : "Internal Server Error";
+      
 
   return res.status(statusCode).json({
     success: false,
